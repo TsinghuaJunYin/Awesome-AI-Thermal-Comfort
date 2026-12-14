@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thermal comfort theory, comparison targets, and versions</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="thermal-comfort-theory-comparison-targets-and-versions">Thermal comfort theory, comparison targets, and versions</h1>
+<h2 id="heat-balance-and-historical-sources">Heat balance and historical sources</h2>
+<p>Fanger's <em>Thermal comfort: analysis and applications in environmental engineering</em> was published by Danish Technical Press in 1970. The <a href="https://openlibrary.org/works/OL6088777W/Thermal_comfort?edition=thermalcomfortan0000fang">bibliographic record</a> and <a href="https://orbit.dtu.dk/files/5639613/Lab-historie-uk-2.pdf">DTU laboratory history</a> provide historical context. The monograph is background reading outside the paper count.</p>
+<p><a href="https://doi.org/10.1136/oem.30.4.313">The 1973 practical assessment</a> discusses physiological and environmental conditions through applications. Its historical journal title is <em>British Journal of Industrial Medicine</em>. The 1970 theoretical source, subsequent practical review, later standards, and current software implementations retain separate identities.</p>
+<h2 id="three-comparison-objects">Three comparison objects</h2>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>Output and reference</th>
+<th>Conditions to align</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heat balance and physical indices</td>
+<td>Calculated response from environment, clothing, and metabolism</td>
+<td>Input measurements/assumptions, units, model settings, and implementation version</td>
+</tr>
+<tr>
+<td>Adaptive field models</td>
+<td>Population response associated with climate, thermal history, and adjustment opportunities</td>
+<td>Building operation, outdoor conditions, personal control, and sampled field population</td>
+</tr>
+<tr>
+<td>Personal learning models</td>
+<td>A person's sensation, preference, comfort, or acceptability</td>
+<td>Target scale, available feedback, calibration, person grouping, and time cutoff</td>
+</tr>
+</tbody>
+</table>
+<p>An index-to-label mapping has explicit thresholds and a fitting scope. A comparison can fit the mapping on training data, freeze it, and then score all models against the same measured subjective target. This preserves both the original physical quantity and the target being predicted.</p>
+<h2 id="adaptation-supplies-context">Adaptation supplies context</h2>
+<p><a href="https://researchers.mq.edu.au/en/publications/developing-an-adaptive-model-of-thermal-comfort-and-preference/">De Dear and Brager's 1998 paper</a> and <a href="https://cbe.berkeley.edu/research/adaptive-comfort-model/">the CBE project description</a> connect responses with operating mode and behavioral/psychological adjustment. A matched design can compare contextual population models and person-specific models with equal input and feedback budgets, then hold a season or building out. Clothing, activity, outdoor conditions, and control opportunity are recorded when they are available at prediction time.</p>
+<p>The formal paper has two authors, de Dear and Brager. The 1997 project report and discussion-bearing references have their own bibliographic forms. Author manuscripts and formal volume/page records are tracked separately.</p>
+<h2 id="local-responses-and-whole-body-aggregation">Local responses and whole-body aggregation</h2>
+<p>The 2010 series contains <a href="https://doi.org/10.1016/j.buildenv.2009.06.018">local sensation</a>, <a href="https://doi.org/10.1016/j.buildenv.2009.06.015">local comfort</a>, and <a href="https://doi.org/10.1016/j.buildenv.2009.06.020">whole-body sensation/comfort</a>. Its extended local scale and nonuniform/transient exposures define a specific modeling task. Local coefficients, thermal state, activity, and aggregation rules belong beside the implementation.</p>
+<p>A paired experiment can measure physiological state, local sensation, local comfort, and whole-body response under the same exposure. It can then locate errors in physiology, subjective mapping, and aggregation. This structure is useful for personal devices, asymmetric radiation, and changing exposures.</p>
+<h2 id="physiological-simulation-and-measured-labels">Physiological simulation and measured labels</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2020.110575">JOS-3</a> represents seventeen body segments and predicts physiological states under transient/nonuniform boundaries. <a href="https://github.com/TanabeLab/JOS-3">The author implementation</a> supplies executable model logic. Person parameters, activity, clothing, boundary conditions, and software version accompany each run. Measured temperatures and subjective votes provide distinct reference channels for evaluating physiology and experience.</p>
+<p>Neural residual correction acts on an explicit simulator's output. Equation-loss constraints act on an optimization objective. Calculated physiological proxies add an intermediate training quantity. These choices can be compared independently under a common measured reference and tuning budget.</p>
+<h2 id="paper-and-software-versions">Paper and software versions</h2>
+<p><a href="https://doi.org/10.1016/j.softx.2020.100578">The 2020 pythermalcomfort paper</a> describes a research software contribution; current releases have their own API and model options. A computational comparison records the installed version, function/model selection, inputs, units, and output mapping. The publication year, DOI year, and software release date remain separate metadata.</p>
+<p><a href="https://doi.org/10.1016/j.buildenv.2025.113588">The 2025 physiological-constraint paper</a> has a <a href="https://doi.org/10.1016/j.buildenv.2025.113938">formal correction</a>. The related version link accompanies its bibliographic history. Quantitative comparisons should bind the exact paper version, correction content, implementation, and study protocol before presenting a common numerical ranking.</p></main></body></html>

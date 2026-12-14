@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Study comparisons</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="study-comparisons">Study comparisons</h1>
+<p>Methods and reported conditions are paired with concrete experimental comparisons. The comparison column describes proposed study designs.</p>
+<h2 id="scenario-aware-thermal-discomfort-assessment-across-heterogeneous-building-operation-modes-evidence-from-the-ashrae-global-thermal-comfort-database-ii">Scenario-aware thermal discomfort assessment across heterogeneous building operation modes: Evidence from the ASHRAE Global Thermal Comfort Database II</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108061">Paper</a> · Publication / issue: 2026-11-15</p>
+<p>Combines LightGBM, an MLP, and logistic regression with operation mode, climate, season, and building type; preprocessing and calibration stay inside training folds.</p>
+<p><strong>Study setting:</strong> Uses 20,078 records and building-grouped five-fold evaluation. Balanced accuracy is 0.695 for building grouping and 0.540 for strict geographical holdout.</p>
+<p><strong>Comparison:</strong> Separate building-grouped, geographical, operation-mode, and seasonal tests; fit calibration and thresholds inside training.</p>
+<h2 id="addressing-data-sparsity-in-thermal-comfort-evaluation-a-dynamic-constraint-relaxation-framework-using-large-language-models">Addressing data sparsity in thermal comfort evaluation: A dynamic constraint relaxation framework using large language models</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115106">Paper</a> · Publication / issue: 2026-10-01</p>
+<p>Agentic retrieval converts language or software requests into queries, relaxes constraints dynamically, and computes cohort TSV probability distributions.</p>
+<p><strong>Study setting:</strong> Retrieval coverage, cohort size, distribution shift, and individual prediction are distinct quantities. The energy example uses a sensitivity surrogate.</p>
+<p><strong>Comparison:</strong> Compare strict retrieval and successive relaxation at fixed minimum cohort size, measuring cohort shift and distribution quality.</p>
+<h2 id="thermal-comfort-prediction-with-limited-local-data-utilizing-heterogeneous-external-sources-via-federated-learning">Thermal comfort prediction with limited local data utilizing heterogeneous external sources via federated learning</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.117022">Paper</a> · Publication / issue: 2026-07</p>
+<p>FedEL evaluates client updates with target-host data and aggregates updates according to their host-specific predictive utility.</p>
+<p><strong>Study setting:</strong> Host labels used for fitting, update selection, and final testing have separate budgets. Institution, person, and building holdouts define different transfers.</p>
+<p><strong>Comparison:</strong> Allocate host labels separately to fitting, update selection, and final testing; add person and building holdouts.</p>
+<h2 id="personalized-thermal-comfort-prediction-using-occupant-features-from-video-recordings">Personalized thermal comfort prediction using occupant features from video recordings</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114321">Paper</a> · Publication / issue: 2026-06-01</p>
+<p>An LSTM combines RGB pose and clothing features with temperature and humidity for three-class TPV, reporting weighted F1 87.8% and AUC 0.92.</p>
+<p><strong>Study setting:</strong> The experiment lasts ninety minutes per participant; vote events and derived minute-level samples retain separate units. LOSO and cross-season/building tests have different scopes.</p>
+<p><strong>Comparison:</strong> Group original vote events before frame/minute expansion, then test unseen people and a later season.</p>
+<h2 id="from-seven-points-to-probabilities-ordinal-learning-for-risk-aware-thermal-comfort-prediction">From seven points to probabilities: Ordinal learning for risk-aware thermal comfort prediction</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114426">Paper</a> · Publication / issue: 2026-05</p>
+<p>Uses cumulative-link ordinal learning to produce class probabilities, evaluating error distance, calibration, and cross-corpus behavior.</p>
+<p><strong>Study setting:</strong> Calibration, tail errors, decision thresholds, and ordinary classification performance each retain their evaluation quantity.</p>
+<p><strong>Comparison:</strong> Fix target scale and calibration budget; compare class accuracy, large-distance mistakes, and thresholded decision risk.</p>
+<h2 id="benchmarking-zero-shot-vision-language-models-against-supervised-learning-for-concurrent-metabolic-rate-and-clothing-insulation-estimation">Benchmarking zero-shot vision-language models against supervised learning for concurrent metabolic rate and clothing insulation estimation</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114408">Paper</a> · Publication / issue: 2026-04</p>
+<p>Compares supervised multitask models and zero-shot vision-language models on 2,250 synthetic videos with expert MET/CLO parameter labels, including inference latency.</p>
+<p><strong>Study setting:</strong> Synthetic parameter labels, measured human metabolism, and subjective comfort are separate reference sources and downstream targets.</p>
+<p><strong>Comparison:</strong> Pair synthetic parameter labels with an independent real-human parameter-estimation test under matched sensing conditions.</p>
+<h2 id="understanding-how-data-preprocessing-pipelines-affect-machine-learning-models-on-feature-rich-thermal-comfort-prediction">Understanding how data preprocessing pipelines affect machine learning models on feature-rich thermal comfort prediction</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115771">Paper</a> · Publication / issue: 2026-03-15</p>
+<p>Compares 672 preprocessing configurations across RF, XGBoost, SVM, and ANN, varying balancing, scaling, dimensionality reduction, and order.</p>
+<p><strong>Study setting:</strong> Pipeline selection belongs inside training validation. Participants, configuration trials, and external tests have separate denominators.</p>
+<p><strong>Comparison:</strong> Select the full preprocessing pipeline inside nested training folds; report participant-level uncertainty.</p>
+<h2 id="leveraging-ordinal-information-to-improve-thermal-comfort-prediction-with-deep-learning-models">Leveraging ordinal information to improve thermal comfort prediction with deep learning models</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115654">Paper</a> · Publication / issue: 2026-03-01</p>
+<p>Combines cumulative binary decomposition and cost-sensitive decisions across conventional ML, DNN, MLP, and Transformer models.</p>
+<p><strong>Study setting:</strong> The experimental corpus has 1,954 records and twelve variables; the CTCD office subset has 4,314 records and thirteen variables. Each corpus retains its task and scoring protocol.</p>
+<p><strong>Comparison:</strong> Separate ordinal representation, probability calibration, and decision costs with fixed data and tuning budgets.</p>
+<h2 id="multi-source-domain-adaptation-for-personalized-thermal-comfort-prediction-using-wearable-sensors">Multi-source domain adaptation for personalized thermal comfort prediction using wearable sensors</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.116718">Paper</a> · Publication / issue: 2026-01</p>
+<p>SMAT extracts CNN–LSTM features and uses LMMD to select and align similar source participants using unlabeled target-person observations.</p>
+<p><strong>Study setting:</strong> The field setting contains sixteen people and 1,919 valid samples, with another twelve-person chamber evaluation. Target-data access and target-label access have separate budgets.</p>
+<p><strong>Comparison:</strong> Compare zero target access, deployment-prefix unlabeled adaptation, and whole-sequence unlabeled adaptation.</p>
+<h2 id="vision-based-personal-thermal-comfort-modeling-under-facial-occlusion-scenarios">Vision-based personal thermal comfort modeling under facial occlusion scenarios</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.115566">Paper</a> · First online: 2025-03-04 · Publication / issue: 2025-05</p>
+<p>YOLOv8 and FaceMesh identify occlusion and visible regions; aligned infrared temperatures feed random-forest subjective-response models.</p>
+<p><strong>Study setting:</strong> The cleaned set contains 3,029 samples with a 21/5/2 participant split. Detection and classification retain their original component and combined metric definitions.</p>
+<p><strong>Comparison:</strong> Track every capture attempt through detection and prediction; report per-person coverage beside conditional classification.</p>
+<h2 id="a-generalized-thermal-comfort-model-using-thermographic-images-and-compact-convolutional-transformers-towards-scalable-and-adaptive-occupant-comfort-optimization">A generalized thermal comfort model using thermographic images and compact convolutional transformers: Towards scalable and adaptive occupant comfort optimization</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2024.112118">Paper</a> · Publication / issue: 2024-12</p>
+<p>Uses CCT image features with leave-one-subject-out and leave-one-group-out tests for thermal sensation.</p>
+<p><strong>Study setting:</strong> Person identity, mask condition, acquisition device, and room coverage accompany image-level results and cross-person comparisons.</p>
+<p><strong>Comparison:</strong> Hold people and mask conditions consistently and compare acquisition coverage under the same imaging device.</p>
+<h2 id="development-of-the-ashrae-global-thermal-comfort-database-ii">Development of the ASHRAE Global Thermal Comfort Database II</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2018.06.022">Paper</a> · Publication / issue: 2018-09</p>
+<p>Combines measured indoor environmental conditions with contemporaneous subjective thermal votes and contextual fields.</p>
+<p><strong>Study setting:</strong> Rows, people, buildings, and source studies are separate units. Historical publication and maintained data versions retain their own field coverage and missingness.</p>
+<p><strong>Comparison:</strong> Group by source study, building, participant, and vote event; preserve missingness and database version.</p>
+<h2 id="personalized-thermal-comfort-inference-using-rgb-video-images-for-distributed-hvac-control">Personalized thermal comfort inference using RGB video images for distributed HVAC control</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2018.02.049">Paper</a> · Publication / issue: 2018-06-15</p>
+<p>Combines skin/face extraction and Eulerian video magnification to infer thermoregulatory changes from RGB facial signals.</p>
+<p><strong>Study setting:</strong> The 20 °C and 30 °C settings yield sixteen successes among eighteen salient cases. This case-based denominator accompanies the signal interpretation.</p>
+<p><strong>Comparison:</strong> Retain all participants and temperature conditions when reporting signal extraction and subjective prediction.</p>
+<h2 id="towards-unsupervised-learning-of-thermal-comfort-using-infrared-thermography">Towards unsupervised learning of thermal comfort using infrared thermography</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2017.11.021">Paper</a> · Publication / issue: 2018-02</p>
+<p>Uses a three-state HMM and discretized facial temperature sequences to infer cold discomfort, comfort, and warm discomfort from 457 votes.</p>
+<p><strong>Study setting:</strong> Four infrared point sensors are mounted on glasses. Study-fitted distributions, discomfort specificity, and overall three-class performance retain distinct definitions.</p>
+<p><strong>Comparison:</strong> Freeze emission parameters before future-day or new-person testing and count calibration observations.</p>
+<h2 id="subject-specific-baseline-correction-for-multimodal-physiological-sensing-revealing-distinct-physiological-associations-of-thermal-sensation-comfort-and-preference">Subject-specific baseline correction for multimodal physiological sensing: Revealing distinct physiological associations of thermal sensation, comfort, and preference</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114914">Paper</a> · Publication / issue: 2026-09</p>
+<p>Uses EEG, ECG, and EDA changes relative to a person's neutral resting baseline to study TSV, TCV, and TPV associations.</p>
+<p><strong>Study setting:</strong> The study covers young healthy participants in a cold-region context and 15–27 °C conditions. Calibration time and measured channels form adaptation resources.</p>
+<p><strong>Comparison:</strong> At fixed calibration time, compare raw values, population baselines, and personal neutral-baseline differences.</p>
+<h2 id="multimodal-fusion-based-dynamic-thermal-comfort-prediction-for-cross-subject-generalization">Multimodal fusion-based dynamic thermal comfort prediction for cross-subject generalization</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115092">Paper</a> · Publication / issue: 2026-10-01</p>
+<p>Combines whole-body infrared images with ambient temperature and compares feature/fusion mechanisms including CBAM and FiLM.</p>
+<p><strong>Study setting:</strong> There are 2,005 paired samples. Participants, complete exposure events, devices, seasons, and real offices define successive generalization tests.</p>
+<p><strong>Comparison:</strong> Hold complete people and exposure events out; compare snapshot, past-only sequence, and fusion models.</p>
+<h2 id="personal-thermal-comfort-models-with-wearable-sensors">Personal thermal comfort models with wearable sensors</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2019.106281">Paper</a> · First online: 2019-07-18 · Publication / issue: 2019-09</p>
+<p>Collects skin temperature, heart rate, environmental signals, and feedback; compares personal models and sensor/feedback choices.</p>
+<p><strong>Study setting:</strong> Repeated cross-validation evaluates within-person data. Future blocks, unseen people, acquisition burden, and device costs extend the deployment test.</p>
+<p><strong>Comparison:</strong> Compare repeated within-person folds with a complete future block at the same feedback and sensor budget.</p>
+<h2 id="data-efficient-comfort-modeling-active-transfer-learning-for-predicting-personal-thermal-comfort-using-limited-data">Data-efficient comfort modeling: Active transfer learning for predicting personal thermal comfort using limited data</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2024.114507">Paper</a> · First online: 2024-07-03 · Publication / issue: 2024-09-15</p>
+<p>Combines CNN–LSTM transfer with committee disagreement to request informative target feedback for preference, acceptability, and air movement.</p>
+<p><strong>Study setting:</strong> A 9.8% target-feedback budget is about two training votes per person, one each for AC/NV; ten test observations per person are randomly held out. Preference accuracy is 0.668 versus 0.675 for the full-data reference.</p>
+<p><strong>Comparison:</strong> Match total feedback and AC/NV coverage for random versus active queries; add a future-period test.</p>
+<h2 id="personalized-thermal-comfort-elicitation-for-human-centric-building-environments-with-low-cognitive-load-conversational-ai">Personalized thermal comfort elicitation for human-centric building environments with low-cognitive-load conversational AI</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114586">Paper</a> · Publication / issue: 2026-06-01</p>
+<p>LTPref-BOUNCE combines language agents, active questions, and Bayesian uncertainty reduction to infer neutral temperature and sensitivity.</p>
+<p><strong>Study setting:</strong> Approximately four-turn convergence comes from 1,680 simulated cases; fifteen human participants supply controlled satisfaction and interaction-burden evidence.</p>
+<p><strong>Comparison:</strong> At equal questions compare fixed questionnaires, non-language active selection, and dialogue, including human time.</p>
+<h2 id="a-graph-attention-based-framework-for-explainable-thermal-comfort-prediction-using-infrared-facial-landmarks">A graph attention-based framework for explainable thermal comfort prediction using infrared facial landmarks</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115349">Paper</a> · Publication / issue: 2026-12-01</p>
+<p>Extracts landmarks from grayscale thermograms, forms an anatomical graph, and combines regional temperature differences, pose, and global features with a multi-head GAT.</p>
+<p><strong>Study setting:</strong> Four-class accuracy is 0.97 for mixed samples and 0.69 for LOSO, with LOSO XGBoost 0.61. Detection coverage and conditional classification have separate denominators.</p>
+<p><strong>Comparison:</strong> Keep detection failures in the end-to-end denominator and compare graph versus non-graph models under LOSO.</p>
+<h2 id="feature-selection-based-adaptive-sensor-deployment-for-indoor-thermal-comfort-prediction">Feature selection-based adaptive sensor deployment for indoor thermal comfort prediction</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114510">Paper</a> · Publication / issue: 2026-05-15</p>
+<p>Uses XGBoost, SHAP, and sensor-combination analysis to organize context-dependent fixed-sensor priorities and activation strategies.</p>
+<p><strong>Study setting:</strong> Filtering the large source database yields about 1,900 complete air-conditioned office records. The 84.51% result belongs to that analytic subset.</p>
+<p><strong>Comparison:</strong> Freeze complete-case selection before model fitting; compare missingness and operation-mode strata explicitly.</p>
+<h2 id="personal-comfort-models-based-on-a-6month-experiment-using-environmental-parameters-and-data-from-wearables">Personal comfort models based on a 6‐month experiment using environmental parameters and data from wearables</h2>
+<p><a href="https://doi.org/10.1111/ina.13160">Paper</a> · First online: 2022-11-25 · Publication / issue: 2022-11</p>
+<p>Collects environmental signals, wearables, and momentary questionnaires, comparing seven model families and feedback learning curves.</p>
+<p><strong>Study setting:</strong> The open longitudinal setting supports within-person data-budget analysis. Complete future intervals and new people provide additional test units.</p>
+<p><strong>Comparison:</strong> Use deployment-date training cutoffs and participant-level resampling for future-block performance.</p>
+<h2 id="physics-informed-neural-networks-for-robust-thermal-comfort-prediction-overcoming-data-quality-limitations-through-physiological-constraints">Physics-Informed Neural Networks for robust thermal comfort prediction: Overcoming data quality limitations through physiological constraints</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2025.113588">Paper</a> · Publication / issue: 2025-11-01</p>
+<p>Uses Gagge/JOS-3 outputs such as core/skin temperatures and wettedness with TSV, adding energy-balance and range constraints.</p>
+<p><strong>Study setting:</strong> Calculated intermediate physiology and independent human measurements are separate references. The formal correction is part of the publication's version history.</p>
+<p><strong>Comparison:</strong> Pair unconstrained, calculated-physiology constrained, and measured-physiology models at equal tuning budgets.</p>
+<h2 id="limitations-of-widely-used-machine-learning-algorithms-for-modeling-personal-thermal-preferences">Limitations of widely used machine learning algorithms for modeling personal thermal preferences</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.116889">Paper</a> · Publication / issue: 2026-02-15</p>
+<p>Compares ten common algorithms and ComfortGPT for unseen environmental ranges, preference drift, and limited-data setpoint prediction.</p>
+<p><strong>Study setting:</strong> The target is a thermostat setpoint proxy. User count, selected experiments, schedules, equipment, and shared-space effects define its interpretation.</p>
+<p><strong>Comparison:</strong> Separate environmental-range extrapolation, temporal drift, and few-shot adaptation; retain actual thermostat context.</p>
+<h2 id="spatiotemporal-prediction-of-thermal-comfort-in-open-plan-offices-a-data-efficient-framework-integrating-machine-learning-and-modified-pmvst-model">Spatiotemporal prediction of thermal comfort in open-plan offices: A data-efficient framework integrating machine learning and modified PMVst model</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2025.114167">Paper</a> · Publication / issue: 2026-02-15</p>
+<p>Combines environmental time-series forecasts, sparse spatial interpolation, and a modified PMVst index.</p>
+<p><strong>Study setting:</strong> Environmental R² and subjective-response scores retain separate targets. New positions, future periods, people, and buildings define different transfers.</p>
+<p><strong>Comparison:</strong> Hold future times, unseen positions, and external buildings out as separate tasks.</p>
+<h2 id="a-machine-learning-approach-for-predicting-thermal-and-visual-comfort-in-naturally-ventilated-hospital-buildings-in-rural-regions">A machine learning approach for predicting thermal and visual comfort in naturally ventilated hospital buildings in rural regions</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114663">Paper</a> · Publication / issue: 2026-06-25</p>
+<p>Compares six learning families for separate thermal and visual outputs in a naturally ventilated hospital.</p>
+<p><strong>Study setting:</strong> Records, people, questionnaire targets, training-only feature selection, and external hospitals are distinct evaluation units.</p>
+<p><strong>Comparison:</strong> Use training-only feature selection and separate thermal/visual labels, people, and external-hospital tests.</p>
+<h2 id="visual-determinants-of-outdoor-thermal-comfort-integrating-explainable-ai-and-perceptual-assessments">Visual determinants of outdoor thermal comfort: integrating explainable AI and perceptual assessments</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114322">Paper</a> · Publication / issue: 2026-04-01</p>
+<p>Uses visual models, maximum-clique selection, perceptual ratings, and random forests to analyze visual features and perceived warmth.</p>
+<p><strong>Study setting:</strong> Image-viewing responses, measured outdoor exposure, and intervention effects are distinct layers that can be paired at the same place and time.</p>
+<p><strong>Comparison:</strong> Collect matched photographs, radiation exposure, and independent human votes at the same places and times.</p>
+<h2 id="modeling-and-prediction-of-thermal-comfort-in-outpatient-hospital-settings-based-on-multimodal-field-measured-data">Modeling and prediction of thermal comfort in outpatient hospital settings based on multimodal field-measured data</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.116794">Paper</a> · Publication / issue: 2026-02-01</p>
+<p>Uses CNN–LSTM–MAML with 11,088 valid records for short-horizon prediction and reduced-input comparisons.</p>
+<p><strong>Study setting:</strong> The thirty-minute forecast requires explicit input visibility, patient grouping, dates, and lag structure. Records retain their own unit beside unique people.</p>
+<p><strong>Comparison:</strong> Freeze input visibility at forecast time and group repeated records by patient and date.</p>
+<h2 id="thermal-comfort-prediction-under-summer-overheating-conditions-in-naturally-ventilated-residential-buildings-in-cold-regions-a-long-term-tracking-study">Thermal comfort prediction under summer overheating conditions in naturally ventilated residential buildings in cold regions: A long-term tracking study</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115981">Paper</a> · Publication / issue: 2026-04-01</p>
+<p>Compares aPMV and eight learning approaches with long-term environmental/questionnaire data, including outdoor-temperature inputs.</p>
+<p><strong>Study setting:</strong> The 7,926 records contain repeated observations. Objective overheating, subjective responses, home grouping, and future periods are separate tests.</p>
+<p><strong>Comparison:</strong> Keep home, household/person, and future-period holdouts separate while preserving the label source.</p>
+<h2 id="prediction-of-the-elderlys-occupancy-pattern-and-dynamic-thermal-sensation-in-nursing-home--a-case-in-chongqing">Prediction of the elderly's occupancy pattern and dynamic thermal sensation in nursing home – A case in Chongqing</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.117019">Paper</a> · Publication / issue: 2026-07</p>
+<p>Uses a Markov occupancy model and environmental, physiological, behavioral, and spatiotemporal features for thermal sensation.</p>
+<p><strong>Study setting:</strong> Each season includes sixteen people; cross-season identity is preserved explicitly. Occupancy, sensation, and training-only resampling form separate stages.</p>
+<p><strong>Comparison:</strong> Preserve cross-season identity and train-fold-only resampling; test occupancy and sensation modules separately.</p>
+<h2 id="deciphering-thermal-sensation-under-winter-demand-response-physiological-psychological-drivers-and-prediction-models">Deciphering thermal sensation under winter demand response: Physiological-psychological drivers and prediction models</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.117461">Paper</a> · Publication / issue: 2026-06-15</p>
+<p>Examines steady, preheating, holding, and cooling phases, using LASSO-selected history and random forests for TSV.</p>
+<p><strong>Study setting:</strong> Holding temperatures are 25/27/29 °C. One-, three-, and five-minute histories are past inputs within the defined winter protocol.</p>
+<p><strong>Comparison:</strong> Hold complete exposures out and use only earlier observations when forming thermal-history features.</p>
+<h2 id="a-dual-path-model-for-predicting-local-thermal-sensation-of-the-elderly-in-cold-environments-integrating-thermal-history-and-cold-load">A dual-path model for predicting local thermal sensation of the elderly in cold environments: integrating thermal history and cold load</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.117428">Paper</a> · Publication / issue: 2026-06</p>
+<p>Builds nonlinear cooling and rewarming pathways using thermal history and cooling load.</p>
+<p><strong>Study setting:</strong> Local thermal sensation, whole-body comfort, path-specific dynamics, aggregate fits, and new-person tests retain separate outcomes.</p>
+<p><strong>Comparison:</strong> Compare cooling and rewarming paths with held-out people and the same local response scale.</p>
+<h2 id="a-co-simulation-methodology-for-integrating-data-driven-thermal-sensation-models-with-building-energy-control">A co-simulation methodology for integrating data-driven thermal sensation models with building energy control</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.116745">Paper</a> · Publication / issue: 2026-02</p>
+<p>Connects PMV, LightGBM, and PINN–VAE to bounded discrete setpoint search to compare comfort-energy trade-offs.</p>
+<p><strong>Study setting:</strong> Action space, supervisory logic, model fitting feedback, and computed PMV constraints define the simulated comparison.</p>
+<p><strong>Comparison:</strong> First substitute predictors under fixed control logic, then change the controller under a fixed predictor.</p>
+<h2 id="data-driven-control-of-split-heat-pump-system-based-on-thermal-preference-prediction">Data-driven control of split heat-pump system based on thermal preference prediction</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.118039">Paper</a> · First online: 2026-08-03 · Publication / issue: 2026-11</p>
+<p>Combines wearable/environmental features for thermal preference and integrates predictions into a real split heat-pump workflow.</p>
+<p><strong>Study setting:</strong> Random-split accuracy is 96.36% and chronological accuracy 65.6%. Physical integration, future predictive reliability, and long-term net energy have separate measurements.</p>
+<p><strong>Comparison:</strong> Use an untouched future block to choose adaptation schedules, then evaluate actions and net energy separately.</p>
+<h2 id="visionmrt-physics-based-outdoor-thermal-exposure-and-comfort-modeling-using-photographs-and-3d-reconstruction">VisionMRT: Physics-based outdoor thermal exposure and comfort modeling using photographs and 3D reconstruction</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108016">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>VisionMRT combines six-direction photographs, semantic segmentation, monocular geometry, surface-energy balance, and radiation calculations for MRT/PET/UTCI.</p>
+<p><strong>Study setting:</strong> The validation has 132 locations and 1,174 records. Radiation-temperature errors retain physical units; contemporaneous subjective votes can add a human-response layer.</p>
+<p><strong>Comparison:</strong> Stratify physical exposure errors by shade, view, weather, and new locations; add matched human responses.</p>
+<h2 id="on-site-measurement-and-machine-learning-prediction-of-age-specific-outdoor-thermal-and-humidity-comfort-in-urban-microclimates-in-summer">On-site measurement and machine learning prediction of age-specific outdoor thermal and humidity comfort in urban microclimates in summer</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.114199">Paper</a> · Publication / issue: 2026-02-15</p>
+<p>Combines environment, physiology, and votes with Bayesian tuning and class resampling for age-group thermal comfort and humidity sensation.</p>
+<p><strong>Study setting:</strong> Six younger and six older participants provide exploratory groups. Repeated records, outcome-specific samples, and person-level uncertainty have separate counts.</p>
+<p><strong>Comparison:</strong> Resample people and retain outcome-specific records; compare age groups with equal feature budgets.</p>
+<h2 id="transient-thermal-sensation-of-pedestrians-at-sun-shade-boundaries-response-patterns-predictive-factors-and-process-modeling">Transient thermal sensation of pedestrians at sun-shade boundaries: response patterns, predictive factors, and process modeling</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115169">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>Identifies three response patterns for bidirectional sun/shade transitions and reconstructs trajectories from amplitude, settling time, and steady response.</p>
+<p><strong>Study setting:</strong> Participant-grouped pattern accuracies 0.79/0.69 refer to response modes. Local/whole-body labels and seven-level TSV use distinct scoring.</p>
+<p><strong>Comparison:</strong> Evaluate full sun/shade trajectories with participant holdouts and direction-specific errors.</p>
+<h2 id="cross-load-thermal-comfort-prediction-in-stratified-micro-environments-model-enhancement-and-real-time-control">Cross-load thermal comfort prediction in stratified Micro-environments: model enhancement and real-time control</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.117931">Paper</a> · Publication / issue: 2026-10</p>
+<p>Jointly selects sensors and tunes PMV models across six loads and twenty-one supply conditions, with Python–Fluent rule control.</p>
+<p><strong>Study setting:</strong> There are 430 candidate sensor locations. Locations, simulation scenarios, and human participants retain separate units.</p>
+<p><strong>Comparison:</strong> Separate sensor-location search from held-out loads and evaluate actual actuation after simulation tests.</p>
+<h2 id="conversational-preference-learning-for-personalized-thermal-comfort-control-with-a-lightweight-large-language-model">Conversational preference learning for personalized thermal comfort control with a lightweight large language model</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.117181">Paper</a> · Publication / issue: 2026-04</p>
+<p>Fine-tunes Gemma-2-2B with LoRA to map feedback histories and language to preferred target temperature.</p>
+<p><strong>Study setting:</strong> The source selects 411 usable trajectories from 450 originals. All sessions, persistent-discomfort exclusions, missing logs, human burden, and selected-trajectory error have separate denominators.</p>
+<p><strong>Comparison:</strong> Report every initiated session, retained-trajectory error, persistent discomfort, missing logs, and user burden.</p>
+<h2 id="dynamic-thermal-sensation-model-during-speaking-behaviours-of-occupants-using-machine-learning">Dynamic thermal sensation model during speaking behaviours of occupants using machine learning</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2025.116702">Paper</a> · Publication / issue: 2026-01-15</p>
+<p>Compares models for silence, presenting, and conversation, testing explicit activity input and cross-behavior transfer.</p>
+<p><strong>Study setting:</strong> Temperatures are 20/24/28 °C. Silent-trained DRF accuracy is 79% within silence, 43% for presenting, and 45.3% for conversation; cross-person testing is a separate axis.</p>
+<p><strong>Comparison:</strong> Cross participant holdouts with silence/presentation/conversation shifts and explicit activity recognition.</p>
+<h2 id="development-of-an-indoor-adaptive-thermal-comfort-model-using-the-causal-diagram-method">Development of an indoor adaptive thermal comfort model using the causal diagram method</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.118097">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>Uses a causal graph and simplified identification problem to examine indoor exposure in adaptation and construct an adaptive model.</p>
+<p><strong>Study setting:</strong> Graph assumptions, exposure timing, adjustment variables, and sensitivity support interpretation. The 19–28 °C interval uses SET units.</p>
+<p><strong>Comparison:</strong> Specify the exposure, causal graph, time scale, and sensitivity analysis before comparing predictive importance and effects.</p>
+<h2 id="climatic-environmental-and-personal-determinants-of-thermal-sensation-in-naturally-ventilated-classrooms-evidence-from-a-multi-season-field-study-using-explainable-machine-learning">Climatic, environmental and personal determinants of thermal sensation in naturally-ventilated classrooms: Evidence from a multi-season field study using explainable machine learning</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.118138">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>Compares neutral/comfort ranges and uses XGBoost–SHAP for climatic, environmental, and personal predictors.</p>
+<p><strong>Study setting:</strong> The corpus has 1,605 records. Season collection, season holdout, independent participants, predictive attribution, and causal effects have distinct meanings.</p>
+<p><strong>Comparison:</strong> Add held-out seasons and people, preserving the difference between prediction attribution and exposure effects.</p>
+<h2 id="a-physics-guided-hybrid-model-for-core-body-temperature-estimation-thermoregulation-model-with-residual-learning">A physics-guided hybrid model for core body temperature estimation: Thermoregulation model with residual learning</h2>
+<p><a href="https://doi.org/10.1016/j.eswa.2026.133001">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>Uses heart rate and head skin temperature with an explicit two-node thermoregulation model and a lightweight neural residual; tests heart-rate noise.</p>
+<p><strong>Study setting:</strong> The output is core temperature for heat-health monitoring. Measured physiology, subjective comfort, residual correction, and equation-loss PINNs are distinct targets/methods.</p>
+<p><strong>Comparison:</strong> Use participant holdouts and measured physiological references, then vary realistic sensor-noise conditions.</p>
+<h2 id="thermal-sensation-and-comfort-models-for-non-uniform-and-transient-environments-part-i-local-sensation-of-individual-body-parts">Thermal sensation and comfort models for non-uniform and transient environments: Part I: Local sensation of individual body parts</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2009.06.018">Paper</a> · Publication / issue: 2010-02</p>
+<p>Models local sensation from local and mean skin temperatures and dynamic physiological changes.</p>
+<p><strong>Study setting:</strong> The extended nine-level local scale and stimulus conditions define this part of the 2010 series. Whole-body seven-level TSV retains a separate label space.</p>
+<p><strong>Comparison:</strong> Retain local scale anchors and compare physiological, subjective-mapping, and aggregation errors separately.</p>
+<h2 id="thermoregulation-model-jos-3-with-new-open-source-code">Thermoregulation model JOS-3 with new open source code</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2020.110575">Paper</a> · Publication / issue: 2021-01</p>
+<p>Simulates skin/core temperature and sweating across seventeen body segments with nonuniform and transient boundary conditions.</p>
+<p><strong>Study setting:</strong> Person parameters, clothing, activity, boundaries, and code version determine the physiological output. Subjective sensation/preference mappings retain their own measured labels.</p>
+<p><strong>Comparison:</strong> Record person parameters and boundary inputs, then compare physiological output with independent measurements.</p>
+<h2 id="adaptation-labels-and-control-interfaces">Adaptation, labels and control interfaces</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Representation and mechanism</th>
+<th>Controlled comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115022">Real-time thermal comfort monitoring guided by public participation: An adaptive robot system</a></td>
+<td>Anti-interference perception, identity tracking, multimodal features, LLM semantic checks and online feedback form a robotic monitoring chain. Personal bias, temporal weighting and sliding windows support adaptation.</td>
+<td>Hold out dates and identities. Match feedback budgets across perception, identity repair and online updates; report frame coverage, mismatches, vote prediction and correction costs.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.applthermaleng.2026.133350">A dynamic adaptive multi-source aggregated transfer learning framework for individual thermal comfort prediction</a></td>
+<td>TCMLPMixer models factor interactions, selects similar transfer sources and adapts fine-tuning to target data availability. Behavior-derived pseudo-labels support online updates.</td>
+<td>Split by person and date. Match feedback budgets while ablating source selection, interaction modeling and pseudo-labels; use independently collected votes to assess calibration and cumulative errors.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114545">Developing a physiological-parameter-based thermal sensation model for warm-biased outdoor settings: Step-down phase of the dynamic part</a></td>
+<td>Local skin-temperature derivatives define strongly and weakly dynamic modes, with a joint sun–wind correction. The model connects local temperatures, overall sensation and multiple subjective scales during cooling.</td>
+<td>Hold out people and complete cooling events. Compare temperature level, derivatives and sun–wind corrections; report peaks, recovery and scale-specific changes over time, alongside warming events.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.bspc.2025.108972">Deep learning-based comparative evaluation of EEG, HRV, and EDA biomarkers for personal thermal comfort prediction</a></td>
+<td>Separate pipelines extract EEG spectra, HRV frequency features and EDA characteristics. Three modality-specific networks undergo Bayesian optimization before prediction and resource comparison.</td>
+<td>Match participant splits and search budgets across modalities. Report acquisition time, burden, latency, calibration and Macro-F1, then quantify gains from combinations.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114324">Development of a D-centred thermal comfort classification model based on the ASHRAE global thermal comfort database II: an Indian case study</a></td>
+<td>DC3 encodes sensation, preference and acceptability into 21 states centered on neutrality. Random forests combine environmental inputs and subjective feedback, retaining diagnostic and adjustment directions.</td>
+<td>Separate physical-only, active-query and observed-feedback budgets. Evaluate state prediction and action suggestions under each, holding out source studies and buildings.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1155/ina/3317919">A Thermal Comfort Index for Healthy Indoor Environments: An Interpretable, Simulation-Based Mixture-of-Experts Model</a></td>
+<td>A neutrality-offset gate blends shape-constrained additive experts. Whole-body drivers, local nonuniformity and exposure dynamics produce a bounded score and three classes.</td>
+<td>Separate standard-derived labels from independent occupant feedback. Under matched perturbations, compare response direction and calibration, then test warm/cool gating and local penalties by population and space.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.118273">Probabilistic lookahead HVAC control for thermal comfort</a></td>
+<td>A POMDP tracks latent thermal and occupant states through particle beliefs and POUCT planning. Greedy shares the action catalogue and reward; PID-PMV supplies a feedback baseline.</td>
+<td>Fix actions, initial states and rewards while increasing missing observations, noise and occupant changes. Compare planning depth, compute, comfort and smoothness; evaluate physical energy with an equipment model.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117961">Personal multi-zone body thermal management via residual adaptation of physiological-based reinforcement learning</a></td>
+<td>A SAC baseline controls six coupled regions, and DAgger trains a bounded residual layer for regional targets. Baseline reuse and target-profile adaptation are evaluated separately.</td>
+<td>Share the baseline across full retraining and residual adaptation. Evaluate tracking, occupant votes and heating power separately, recording regional allocation and adaptation data.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2608.20423">From Thermal Preference Prediction to Adaptive Thermal Intervention: A Reinforcement Learning Approach Using Physiological and Environmental Sensing</a></td>
+<td>Participant-specific Comfort Oracles predict cooler, unchanged and warmer preferences, then contextual bandits, Q-learning and DQN compare intervention magnitude and stability.</td>
+<td>Hold the predictor and feedback budget fixed while adding calibrated dynamics and actuation. Report preference probability, actions, measured temperature and electricity to connect proxy outcomes with physical responses.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.25850">From Heat Stress to Perception: Interpretable Data-Driven Models of Human Thermal Sensation</a></td>
+<td>PCE surrogates enable Sobol decomposition, while an MLP classifies five sensation levels. Shared meteorological inputs compare drivers and interactions of PET, SET, UTCI and reported votes.</td>
+<td>Compare sensitivities under common weather ranges and reweighted distributions, then hold out cities and seasons. Map airflow, shading and humidity interventions to both stress metrics and subjective votes.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="components-editing-and-verification">Components, editing and verification</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Representation and mechanism</th>
+<th>Controlled comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114669">Cooperative control strategy for local and overall thermal environment: Optimizing thermal comfort and energy efficiency in offices</a></td>
+<td>Field-trained personal comfort models coordinate individual radiant panels and background HVAC.Occupant feedback and EnergyPlus cooling loads form separate evaluation stages.</td>
+<td>Fix the personal model, actuator limits and weather across centralized, local and coordinated control; report person-level satisfaction, vote coverage, actions and measured electricity alongside simulated loads.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114958">Mixed-effects and clustering approaches to thermal comfort in Indian university buildings</a></td>
+<td>Linear mixed-effects models separate building/session variation. PCA organizes thermal load, air movement and humidity perceptions, and K-means identifies three session-level profiles.</td>
+<td>Hold out sessions, buildings and seasons across fixed effects, random intercepts and personal calibration. Compare added humidity/air-movement information over matched temperature ranges with hierarchical uncertainty.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.114170">Quantifying the consistency and informativity of thermal sensation votes for comfort-driven building control</a></td>
+<td>Preference votes represent desired adjustment direction. Jensen–Shannon distance compares sensation/preference temperature distributions, and logic-aware information gain compares three- and seven-point scales.</td>
+<td>Fix response counts and controller while crossing three-point sensation, seven-point sensation and direct preference; compare conditional information gain, direction errors, repeatability and response time under person/source holdouts.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.113906">Enhancing thermal comfort in shared building spaces: A group thermal preference framework and optimization strategies</a></td>
+<td>Optimal temperature, sensitivity and maximum satisfaction characterize groups. Stochastic compositions vary group size and preference diversity; SAR evaluates outcomes relative to group-achievable satisfaction.</td>
+<td>Fix personal preference curves and energy budgets; compare mean satisfaction, worst-group outcomes, SAR and group size. Vary zoning or seating and report achievable ceilings and attained fractions.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114626">Explainable inverse design of indoor air supply for thermal comfort using reinforcement learning and decision trees</a></td>
+<td>A CFD-trained MLP surrogate supports GA and three DDPG strategies for supply speed/temperature. Decision trees distill optimization trajectories, and local Jacobians analyze coupling in rule-based closed loops.</td>
+<td>Fix CFD cases and evaluation budgets while varying search method, trajectory selection and tree depth. Test new initial states and loads for target error, rule fidelity, calls and convergence.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.114102">A probabilistic framework for predicting spatiotemporal intensity and variability of outdoor thermal comfort</a></td>
+<td>Ground weather and remote-sensing descriptors feed K-means, XGBoost and Monte Carlo procedures to predict PET intensity and standard deviation, with distributions supporting acceptable-period assessment.</td>
+<td>Fix weather distributions and location splits across mean-only, mean/variance and distributional surrogates; report calibration, interval coverage and tail exposure, and connect to sensation with independent occupant votes.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114664">A data-driven approach to cluster-specific greening strategies: Optimizing outdoor thermal comfort in traditional village lanes with field measurement, parametric simulation, and interpretable machine learning</a></td>
+<td>Four hundred LHS designs are simulated with Ladybug. Random forests and SHAP describe lane/greenery interactions; tree position, crown size and coverage sensitivities organize design clusters.</td>
+<td>Fix weather and lane constraints across uniform and cluster-specific greening. Hold out lane morphologies, verify through simulation and field microclimate, and add pedestrian exposure and independent preference surveys.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114922">Resource-aware Comfort-Credit control for workstation-differentiated thermal comfort in HVAC–PV–battery office systems</a></td>
+<td>Workstation PMV-proxy deviations form directional priorities for centralized supply-air and energy coordination. Measured FLEXLAB Cells A/B provide references for calibrated virtual-Cell-C replay.</td>
+<td>Fix centralized actuation and weather while ablating priorities and PV/battery resources. Report desk-level comfort duration, worst deviation, Gini, electricity and net imports across preference heterogeneity.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2025.113778">A method of predicting dynamic thermal sensation for e-bike riders under fluctuating solar radiation in winter</a></td>
+<td>UTCI, environmental variables and skin-temperature rates support a dynamic sensation model across building shade, tree shade and sun, with PMV, DTS and Lai-model comparisons.</td>
+<td>Match routes and relative wind while crossing shade order and cycling speed. Hold out people and rides; ablate skin level, derivatives and environmental compensation, and score direction, peaks, recovery and TSV trajectories.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2025.116780">Exploring the main and interaction effects of key factors on bedroom thermal perception using an interpretable machine learning approach</a></td>
+<td>RuleFit learns bedroom thermal perception. H-statistics and ALE describe main/interaction effects of temperature, humidity, air movement, clothing and metabolism across feature combinations.</td>
+<td>Hold out residents, cities and seasons with fixed features/search budgets across additive, RuleFit and explicit-interaction models. Report errors and interaction stability for frequent and rare combinations.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117242">A data-driven comparison of thermal comfort in underground and aboveground residential spaces in a hot and semi-humid climate</a></td>
+<td>Four field datasets cross summer/winter and underground/aboveground spaces. Optuna tunes six model families, with five-fold stratified cross-validation for sensation classification and class imbalance.</td>
+<td>Match class counts and search budgets across within-context CV, cross-space and cross-season transfer; report Macro-F1, calibration, class recall and physical temperature stability.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="dynamic-experience-and-control-interfaces">Dynamic experience and control interfaces</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Mechanism</th>
+<th>Comparison design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114494">A thermal history-incorporated RWI model for dynamic thermal comfort in transportation-commercial integrated continuous underground spaces</a></td>
+<td>Tracked environments, metabolism and sensation inform a history index based on adjacent-location temperature changes and cumulative same-direction transitions, producing a corrected RWI-TEH model.</td>
+<td>Split participants and complete routes; hold current conditions fixed while adding prior changes, durations and transition counts. Evaluate TSV error, turning-point delay and route transfer.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114991">Coupled effects of temperature ramps and localized heating on thermal comfort responses and empirical modelling</a></td>
+<td>Four local-radiation levels are crossed with constant, warming and cooling conditions. Skin temperatures, overall sensation and comfort votes inform empirical response relationships and staged heating.</td>
+<td>Match total heat while comparing continuous, staged and adaptive local heating. Retain person-level trajectories and measure comfort delay, local overheating, overall votes and switching.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114434">Thermal comfort on the move: Understanding thermal alliesthesia on urban walking routes</a></td>
+<td>Body heat storage represents accumulated thermal state across transitions; regime-dependent relationships with comfort votes connect temporal order and spatial microclimates.</td>
+<td>Fix waypoint conditions and vary order and dwell time. Hold out people and seasons, recording heat-storage trajectories, pleasure/comfort peaks, recovery and route acceptance.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115109">Airflow acceptability and thermal comfort of neck-side ventilation as a wearable personalized ventilation strategy</a></td>
+<td>Airflow sensation, thermal sensation, acceptance, face/neck temperatures and local discomfort connect supply intensity with local experience.</td>
+<td>Cross temperature and velocity within people, retaining body-region responses and dryness ratings. Report thermal/airflow acceptance, local discomfort and device power to define individual operating ranges.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.115372">A virtual reality study on the influence of indoor visual quality on thermal comfort perception</a></td>
+<td>Base, Cozy and Industrial versions of one office are compared through sensation, global comfort and preferences, alongside skin temperature and heart rate.</td>
+<td>Balance scenario order and hold out participants; model visual quality, exposure time and preceding scenario jointly. Evaluate subjective effects, physiological responses and cross-scenario calibration separately.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.buildenv.2026.114794">Is there short-term adaptation to repeated thermal stress relief and pleasure? First insights from an experimental study</a></td>
+<td>Bayesian analysis relates thermal-stress reduction, repetition and personal control to sensation, pleasure, relief, hand temperature and heart-rate variability.</td>
+<td>Retain person/sequence hierarchy and cross relief magnitude, rhythm and control. Model sensation, pleasure and relief separately, recording subsequent choices and adaptive-control preferences.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.03942">ThermoForce: A Physics-Structured Interventional World Model for Building HVAC Control</a></td>
+<td>A frozen time-series backbone supplies free response; a 195-parameter monotone forced-response operator learns actuation effects and connects to MPC. Intervention and factual forecasting are evaluated separately.</td>
+<td>Fix backbone, excitation days and control budgets; compare covariate models and free/forced decomposition through effect sign, intervention error, closed-loop violations and energy.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.07777">Online Optimization for Controlling HVAC Systems</a></td>
+<td>Economic MPC compares gradient descent with a custom projection and projected primal–dual updates, connecting per-step compute budgets with tracking and temperature constraints.</td>
+<td>Fix model, initial states and disturbances; sweep iterations and wall-clock budgets, reporting suboptimality, violation magnitude/duration, tracking and energy.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2603.26050">Hierarchical Control Framework Integrating LLMs with RL for Decarbonized HVAC Operation</a></td>
+<td>A fine-tuned language model generates state-dependent action masks; value-based RL learns within the reduced joint action space, connecting semantic priors, exploration and comfort–energy objectives.</td>
+<td>Match language/RL models and interactions; compare fixed and state-dependent masks across disturbances and occupancy through exploration, feasible-action coverage, PPD and cost.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2606.22911">ThermoLLM: LLM-Based Multi-Zone HVAC Control with a Spatiotemporal Context</a></td>
+<td>A Brick-style spatial graph and recent history ground prompts for five-zone heating/cooling plans. Parsing, bounds and rule fallback precede execution of the current step.</td>
+<td>Fix models and call budgets; ablate graph, history and horizon, reporting PMV violations, electricity, latency, fallback and applied-model-action rates separately.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="thermal-baselinescoupling-and-event-level-design">Thermal baselines,coupling and event-level design</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Mechanism</th>
+<th>Comparison design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.33764">Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning</a></td>
+<td>An indoor world model predicts held-action thermal baselines and occupancy. BDQ scores branch-wise advantages against this baseline; Held-Action TD-λ connects delayed responses to learning, alongside action-smoothness regularization.</td>
+<td>Fix world models, interactions and disturbances; cross held-action baselines, history encodings and TD targets. Record occupancy prediction error, PPD, kWh and fan-mode changes while sweeping horizons and smoothness weights.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.08708">Model Predictive Control for Dynamic Hydraulic Balancing in Building Radiator Heating Systems: Modeling, Design, and Experimental Validation</a></td>
+<td>A grey-box model couples rooms, envelope, radiators, valves and a shared hydraulic network. MPC jointly adjusts supply temperature and zone setpoints while an EKF tracks hidden states.</td>
+<td>Match valve authority, weights, observers and warm-up while comparing hydraulic coupling with nominal-flow models. Separate paired simulations from field nights; report sampled violation sums, maxima and supply-temperature trajectories.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.25953">Analysis of trade-offs in urban heat mitigation using a Bayesian Optimization framework for an urban canopy layer model</a></td>
+<td>UT&amp;C connects with Gaussian processes, expected improvement and augmented Tchebycheff scalarization to optimize peak air temperature, post-hot-day nighttime minimum and peak UTCI. Pareto surfaces link heat storage, shading and evapotranspiration.</td>
+<td>Share forcing, orientation, physical-evaluation budgets and hypervolume reference points when comparing adaptive sampling with LHS. Hold out complete heat events/canyons and report all three objectives, uncertainty, water scenarios and construction cost.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2610.25151">Distributionally Robust Chance-Constrained Reinforcement Learning for Home Energy Management under Electric Vehicle Uncertainty</a></td>
+<td>A2-Wasserstein ambiguity set structures trajectory chance constraints. Tightened expectation budgets, distributional cost critics and Lagrangian SAC train the policy; one-step temperature/reachability projections precede execution within actuator limits.</td>
+<td>Fix travel scenarios, forecast error and power limits; cross budget tightening, adversarial augmentation and projection. Record violation hours, degree-hours, budget-exceedance probability, EV targets and cost; separate training-time and deployment-only guards.</td>
+</tr>
+</tbody>
+</table></main></body></html>

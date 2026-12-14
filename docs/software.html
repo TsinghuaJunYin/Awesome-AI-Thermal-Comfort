@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Code, models, and data</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}</style><style>/* classic-blue-theme */
+:root{--paper-accent:#0969DA;--accent:#0969DA;--primary:#0969DA;--link:#0969DA}
+body{color:#202124;background:#fff!important}
+main{background:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+h1,h2,h3,h4,strong,b{color:#202124!important}
+h1,h2,h3,h4{border:0!important;box-shadow:none!important}
+a,a:visited{color:#0969DA!important}a:hover{color:#0550AE!important}
+th{color:#202124;background:#F6F8FA}hr{display:none!important}
+.paper-figure,.paper-hero{padding:0!important;margin:38px auto 46px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.resource-navigation{padding:0!important;margin:28px 0 36px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.figure-caption{margin-top:17px!important}.figure-caption strong{color:#202124!important}
+.figure-credit{margin-top:5px!important;color:#57606A!important}
+
+</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="code-models-and-data">Code, models, and data</h1>
+<h2 id="scenario-aware-thermal-discomfort-assessment-across-heterogeneous-building-operation-modes-evidence-from-the-ashrae-global-thermal-comfort-database-ii">Scenario-aware thermal discomfort assessment across heterogeneous building operation modes: Evidence from the ASHRAE Global Thermal Comfort Database II</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108061">Paper</a> · <a href="https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II">Dataset</a></p>
+<p>Combines LightGBM, an MLP, and logistic regression with operation mode, climate, season, and building type; preprocessing and calibration stay inside training folds.</p>
+<h2 id="addressing-data-sparsity-in-thermal-comfort-evaluation-a-dynamic-constraint-relaxation-framework-using-large-language-models">Addressing data sparsity in thermal comfort evaluation: A dynamic constraint relaxation framework using large language models</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115106">Paper</a> · <a href="https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II">Dataset</a></p>
+<p>Agentic retrieval converts language or software requests into queries, relaxes constraints dynamically, and computes cohort TSV probability distributions.</p>
+<h2 id="leveraging-ordinal-information-to-improve-thermal-comfort-prediction-with-deep-learning-models">Leveraging ordinal information to improve thermal comfort prediction with deep learning models</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115654">Paper</a> · <a href="https://github.com/kailaisun/Thermal-comfort-predict">Code</a></p>
+<p>Combines cumulative binary decomposition and cost-sensitive decisions across conventional ML, DNN, MLP, and Transformer models.</p>
+<h2 id="a-generalized-thermal-comfort-model-using-thermographic-images-and-compact-convolutional-transformers-towards-scalable-and-adaptive-occupant-comfort-optimization">A generalized thermal comfort model using thermographic images and compact convolutional transformers: Towards scalable and adaptive occupant comfort optimization</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2024.112118">Paper</a> · <a href="https://github.com/Gbouna/Generalized-Thermal-Comfort-Model">Code</a> · <a href="https://github.com/Gbouna/Generalized-Thermal-Comfort-Model">Dataset</a></p>
+<p>Uses CCT image features with leave-one-subject-out and leave-one-group-out tests for thermal sensation.</p>
+<h2 id="non-invasive-vision-based-personal-comfort-model-using-thermographic-images-and-deep-learning">Non-invasive vision-based personal comfort model using thermographic images and deep learning</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2024.105811">Paper</a> · <a href="https://github.com/Gbouna/Non-invasive-vision-based-personal-comfort-model">Code</a> · <a href="https://github.com/Gbouna/Non-invasive-vision-based-personal-comfort-model">Dataset</a></p>
+<p>Learns features directly from upper-body thermograms and evaluates three-class and seven-class TSV targets.</p>
+<h2 id="pythermalcomfort-a-python-package-for-thermal-comfort-research">pythermalcomfort: A Python package for thermal comfort research</h2>
+<p><a href="https://doi.org/10.1016/j.softx.2020.100578">Paper</a> · <a href="https://pythermalcomfort.readthedocs.io/">Project</a> · <a href="https://github.com/pythermalcomfort/pythermalcomfort">Code</a></p>
+<p>Implements thermal comfort indices and related physical quantities to support reproducible baseline calculations.</p>
+<h2 id="dimension-analysis-of-subjective-thermal-comfort-metrics-based-on-ashrae-global-thermal-comfort-database-using-machine-learning">Dimension analysis of subjective thermal comfort metrics based on ASHRAE Global Thermal Comfort Database using machine learning</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2019.101120">Paper</a> · <a href="https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II">Dataset</a></p>
+<p>Uses PCA and logistic/SVM models to study multiple dimensions of thermal experience and predict acceptability or preference from existing subjective votes.</p>
+<h2 id="robust-non-intrusive-interpretation-of-occupant-thermal-comfort-in-built-environments-with-low-cost-networked-thermal-cameras">Robust non-intrusive interpretation of occupant thermal comfort in built environments with low-cost networked thermal cameras</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2019.113336">Paper</a> · <a href="https://pfbe.engin.umich.edu/socio-technical-systems/agentic-spaces">Project</a></p>
+<p>Combines low-cost thermal cameras and RGB-D sensing to estimate facial skin temperatures across varying distances and angles.</p>
+<h2 id="development-of-the-ashrae-global-thermal-comfort-database-ii">Development of the ASHRAE Global Thermal Comfort Database II</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2018.06.022">Paper</a> · <a href="https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II">Code</a> · <a href="https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II">Dataset</a></p>
+<p>Combines measured indoor environmental conditions with contemporaneous subjective thermal votes and contextual fields.</p>
+<h2 id="towards-unsupervised-learning-of-thermal-comfort-using-infrared-thermography">Towards unsupervised learning of thermal comfort using infrared thermography</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2017.11.021">Paper</a> · <a href="https://escholarship.org/uc/item/5xd3h77n">Dataset</a></p>
+<p>Uses a three-state HMM and discretized facial temperature sequences to infer cold discomfort, comfort, and warm discomfort from 457 votes.</p>
+<h2 id="developing-an-adaptive-model-of-thermal-comfort-and-preference">Developing an adaptive model of thermal comfort and preference</h2>
+<p><a href="https://researchers.mq.edu.au/en/publications/developing-an-adaptive-model-of-thermal-comfort-and-preference/">Paper</a> · <a href="https://cbe.berkeley.edu/research/adaptive-comfort-model/">Project</a></p>
+<p>Develops an adaptive framework connecting thermal history, contextual expectations, preference, and opportunities for environmental adjustment.</p>
+<h2 id="data-efficient-comfort-modeling-active-transfer-learning-for-predicting-personal-thermal-comfort-using-limited-data">Data-efficient comfort modeling: Active transfer learning for predicting personal thermal comfort using limited data</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2024.114507">Paper</a> · <a href="https://github.com/ideas-lab-nus/ComfortPredict-ActiveTL">Code</a> · <a href="https://github.com/ideas-lab-nus/ComfortPredict-ActiveTL/tree/main/data">Dataset</a></p>
+<p>Combines CNN–LSTM transfer with committee disagreement to request informative target feedback for preference, acceptability, and air movement.</p>
+<h2 id="personal-comfort-models-based-on-a-6month-experiment-using-environmental-parameters-and-data-from-wearables">Personal comfort models based on a 6‐month experiment using environmental parameters and data from wearables</h2>
+<p><a href="https://doi.org/10.1111/ina.13160">Paper</a> · <a href="https://github.com/FedericoTartarini/dorn-longitudinal-tc-study">Code</a> · <a href="https://github.com/FedericoTartarini/dorn-longitudinal-tc-study">Dataset</a></p>
+<p>Collects environmental signals, wearables, and momentary questionnaires, comparing seven model families and feedback learning curves.</p>
+<h2 id="using-facial-expression-to-predict-indoor-thermal-acoustic-comfort">Using facial expression to predict indoor thermal-acoustic comfort</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2025.114154">Paper</a> · <a href="https://discovery.ucl.ac.uk/id/eprint/10220248/">Project</a></p>
+<p>Uses facial action units and random forests to study seven-level comfort in combined acoustic and thermal conditions.</p>
+<h2 id="prediction-of-the-elderlys-occupancy-pattern-and-dynamic-thermal-sensation-in-nursing-home--a-case-in-chongqing">Prediction of the elderly's occupancy pattern and dynamic thermal sensation in nursing home – A case in Chongqing</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.117019">Paper</a> · <a href="https://discovery.ucl.ac.uk/id/eprint/10229685/">Project</a></p>
+<p>Uses a Markov occupancy model and environmental, physiological, behavioral, and spatiotemporal features for thermal sensation.</p>
+<h2 id="visionmrt-physics-based-outdoor-thermal-exposure-and-comfort-modeling-using-photographs-and-3d-reconstruction">VisionMRT: Physics-based outdoor thermal exposure and comfort modeling using photographs and 3D reconstruction</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108016">Paper</a> · <a href="https://shadelab.asu.edu/VisionMRT/">Project</a></p>
+<p>VisionMRT combines six-direction photographs, semantic segmentation, monocular geometry, surface-energy balance, and radiation calculations for MRT/PET/UTCI.</p>
+<h2 id="thermoregulation-model-jos-3-with-new-open-source-code">Thermoregulation model JOS-3 with new open source code</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2020.110575">Paper</a> · <a href="https://github.com/TanabeLab/JOS-3">Code</a></p>
+<p>Simulates skin/core temperature and sweating across seventeen body segments with nonuniform and transient boundary conditions.</p>
+<h2 id="thermollm-llm-based-multi-zone-hvac-control-with-a-spatiotemporal-context">ThermoLLM: LLM-Based Multi-Zone HVAC Control with a Spatiotemporal Context</h2>
+<p><a href="https://arxiv.org/abs/2606.22911">Paper</a> · <a href="https://arxiv.org/pdf/2606.22911">PDF</a> · <a href="https://github.com/inkwik/ThermoLLM">Code</a></p>
+<p>The author repository provides controller, baseline, shared evaluation and custom Sinergym environment entry points for comparing spatial context, history and execution fallback.</p>
+<h2 id="analysis-of-trade-offs-in-urban-heat-mitigation-using-a-bayesian-optimization-framework-for-an-urban-canopy-layer-model">Analysis of trade-offs in urban heat mitigation using a Bayesian Optimization framework for an urban canopy layer model</h2>
+<p><a href="https://arxiv.org/abs/2609.25953">Paper</a> · <a href="https://arxiv.org/pdf/2609.25953">PDF</a> · <a href="https://github.com/Rebwalter/ReSpaceInteraction">Code</a></p>
+<p>The author’s Urban Climate Design Explorer provides an interactive notebook and input/output table for exploring canyon parameters and three thermal metrics.</p></main></body></html>
