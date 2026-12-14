@@ -5,7 +5,7 @@
 Personal feedback, visual and physiological sensing, ordinal probabilities, dynamic exposure, and occupant-centered control.
 
 [Research synthesis](docs/research-brief.md) · [Study comparisons](docs/evidence.md) · [Data and metrics](docs/benchmarks.md) · [Paper notes](docs/papers.md) · [Theory and versions](docs/theory-and-versions.md) · [Code and data](docs/software.md) · [JSON](data/papers.json) · [CSV](data/papers.csv)
-
+ 
 [![From occupant sensing to building actuation](assets/figures/wearable-sensing-actuation-review-2026-fig-11.png)](assets/figures/wearable-sensing-actuation-review-2026-fig-11.png)
 
 **From occupant sensing to building actuation.** The review organizes studies into acquisition, feature integration, personal comfort modeling and building actuation, showing coverage at each stage.
