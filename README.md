@@ -2,7 +2,7 @@
 
 **Papers · Code · Datasets · Metrics · Research Insights**
 
-Personal feedback, visual and physiological sensing, ordinal probabilities, dynamic exposure, and occupant-centered control.
+Personal feedback, visual and physiological sensing, ordinal probabilities, dynamic exposure, and occupant-centered control.  
 
 [Research synthesis](docs/research-brief.md) · [Study comparisons](docs/evidence.md) · [Data and metrics](docs/benchmarks.md) · [Paper notes](docs/papers.md) · [Theory and versions](docs/theory-and-versions.md) · [Code and data](docs/software.md) · [JSON](data/papers.json) · [CSV](data/papers.csv)
  
